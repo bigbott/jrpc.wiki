@@ -10,11 +10,14 @@ I needed a simple Java backend for my SPA/Cordova app. I like Java, but Java fra
 ### Standard
 It is not a JSON-RPC over HTTP specification reference implementation: it follows specification but not exactly. 
 The main difference is request JSON: 
-According to the specification request, JSON should look like this: 
+
+According to the specification, request JSON should look like this: 
+
 `POST example.com/`
 `{"method": "sum", "params": {"a":3, "b":4}, "id":0}`
 
 JRPC expects this:
+
 `POST example.com/Sum `
 `{"data": [3, 4], "dataType": "Integer"}`
 
