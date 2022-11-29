@@ -36,14 +36,17 @@ The differences are:
    
 
 ### Configuration
-File jrpc-config.json should be placed in /resources/ folder (which should be in the classpath).
+
+File `jrpc-config.json` should be placed in /resources/ folder (which should be in the classpath).
+
 jrpc-config.json:
-{
-   "onInitClass": "com.example.InitManager",
-   "onInitMethod": "load",
-   "methodPackage": "com.example.method"
-   "dataPackage": "com.example.data"  
-}
+
+`{`
+   `"onInitClass": "com.example.InitManager",`
+   `"onInitMethod": "load",`
+   `"methodPackage": "com.example.method"`
+   `"dataPackage": "com.example.data"  `
+`}`
 
 The first two parameters are optional and specify the class and method which will be called when the application is (re)loaded on the server (re)start. 
 
@@ -57,18 +60,18 @@ The demo is here. (under construction currently)
 
 ### Getting started
 The best way to start with JRPC is to download JRPC-example project from github. If you don't use Netbeans your IDE should have 
-"Create a project from existing sources" option. Otherwise, change IDE. 
+"Create a project from existing sources" option. Otherwise, please, change IDE or just copy-paste the code manually. 
 JRPC-example project contains full demo code (client and server). 
-The client uses jQuery. If you have this "we don't use jQuery anymore" attitude take it as an opportunity and rewrite the client in "vanilla JavaScript". Lol.
+The client uses jQuery. If you have this "we don't use jQuery anymore" attitude, please, take it as an opportunity and rewrite the client in "vanilla JavaScript". Lol.
 
-More simple Java frameworks
-JPaS - stands for Java Pages Simplified. It is a simple web mini framework intended to create multi-page applications, i.e. applications that know
+### More simple Java frameworks
+**JPaS** - stands for Java Pages Simplified. It is a simple web mini framework intended to create multi-page applications, i.e. applications that know
        how to process GET requests, created by the user clicking a link or bookmark. It does not use any templates e.g. JSP, Velocity, Thymeleaf, etc.
        Instead, it parses plain HTML at server start time using JSoup and modifies them thru Java API at request time.   
 
-JSId - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
+**JSId** - stands for Java Simple Identification. It is an authentication framework that uses custom encrypted JWT (JSON Web Tokens) for authentication. 
        It consists of a JQuery plugin that renders login/register dialogs and a Java Servlet Filter that check credentials and generates tokens.  
 
 
-License
+### License
 MIT license. Please do whatever you want but don't blame me. 
