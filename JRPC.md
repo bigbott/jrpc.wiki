@@ -45,10 +45,15 @@ File `jrpc-config.json` should be placed in /resources/ folder (which should be 
 jrpc-config.json:
 
 `{`
+
    `"onInitClass": "com.example.InitManager",`
+
    `"onInitMethod": "load",`
+
    `"methodPackage": "com.example.method"`
+
    `"dataPackage": "com.example.data"  `
+
 `}`
 
 The first two parameters are optional and specify the class and method which will be called when the application is (re)loaded on the server (re)start. 
