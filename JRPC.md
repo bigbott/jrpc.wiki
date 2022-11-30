@@ -35,12 +35,12 @@ The differences are:
 - Only POST is used. 
 - Data request parameter is always an array.
 - Data returned by the server is always an array.
-- For each method specified in the request e.g. /Sum Java class Sum should be written that implements Method interface with execute method. 
+- For each method specified in the request e.g. /Sum Java class Sum should be written that implements `JrpcMethod ``interface `with `execute `method. 
    
 
 ### Configuration
 
-File `jrpc-config.json` should be placed in /resources/ folder (which should be in the classpath).
+File `jrpc-config.json` should be placed in the `/resources/` folder (which should be in the classpath).
 
 jrpc-config.json:
 
